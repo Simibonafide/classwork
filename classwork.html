@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Classwork</title>
+  </head>
+  <body>
+    <script>
+      const multiply = (a, b) => {
+        if (b === 0) {
+          console.log("cannot multiply by zero");
+        } else if (!a) {
+          console.log("first and second value cannot be empty");
+          return;
+        } else if (!b) {
+          console.log("second value cannot be empty");
+          return;
+        } else {
+          console.log(a * b);
+        }
+      };
+
+      const divide = (c, d) => {
+        if (d === 0) {
+          console.log("cannot multiply by zero");
+        } else if (!c) {
+          console.log("first and second value cannot be empty");
+          return;
+        } else if (!d) {
+          console.log("second value cannot be empty");
+          return;
+        } else {
+          console.log(c * d);
+        }
+      };
+      multiply(5, 5);
+      divide(5, 5);
+    </script>
+  </body>
+</html>
